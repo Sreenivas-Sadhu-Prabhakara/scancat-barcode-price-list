@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; form-action 'self'">
+<title>ScanCat — barcode to price list app for kirana shops and sari-sari stores · Open MSME</title>
+<meta name="description" content="Free offline Android and iOS app: scan EAN/UPC barcodes, the product name and pack fill in from a barcode dictionary on your phone, you set your price, and it exports a clean catalog and price list with Legal Metrology (India) and price-tag (Philippines) fields.">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="ScanCat — barcode to price list">
+<meta property="og:description" content="Scan, price, save, next. Turn hundreds of SKUs into a clean digital price list and catalog CSV in minutes. No account, no cloud.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/accent.css">
+<script src="assets/theme-init.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="./">
+      <span class="dot"></span>
+      <b>Open MSME</b>
+      <span class="tag">ScanCat price list</span>
+    </a>
+    <span class="sp"></span>
+    <a class="home" href="https://sreenivas-sadhu-prabhakara.github.io/openmsme/">All tools</a>
+    <button class="themer" data-themer type="button">Theme</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Retail &amp; kirana · India + Philippines</div>
+      <h1>ScanCat &mdash; barcode to price list</h1>
+      <p class="lede">Typing a price list by hand is so slow that most shops never digitise their catalog at all. With ScanCat you point the phone at each product&rsquo;s barcode: the name and pack fill in from a barcode dictionary on the phone, you type your price, and a clean catalog and price list are ready to share &mdash; for ordering, ONDC or a storefront.</p>
+      <div class="who">
+        <span class="pill">Kirana shops, sari-sari stores and small retailers with hundreds of SKUs</span>
+        <span class="pill reg">Legal Metrology fields (IN)</span>
+        <span class="pill reg">DTI price-tag fields (PH)</span>
+        <span class="pill reg">On-device only</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section class="card">
+      <div class="prose">
+        <h2>What it does</h2>
+        <p>Every retail barcode &mdash; EAN-13, EAN-8, UPC-A, UPC-E &mdash; is a GS1 trade item number with a check digit. ScanCat reads the barcode with the phone camera (or a USB / Bluetooth scanner, or typed digits), <strong>checks the check digit</strong> so a mis-read never gets a price attached, and treats the UPC-A, EAN-13 and UPC-E forms of one product as one product.</p>
+        <p>It then looks the number up in the <strong>barcode dictionary on the phone</strong>. The dictionary fills in two ways: every product you save teaches it, and you can paste in a product list &mdash; your distributor&rsquo;s list, an export from your billing software, or an open product database export &mdash; as CSV or tab-separated text. If the barcode is known, name, brand, pack, category, MRP and maker fill in; if not, you type them once and the app remembers.</p>
+        <p>You set your selling price. The app reads the pack (&ldquo;500 g&rdquo;, &ldquo;1.5 L&rdquo;, &ldquo;6 x 200 ml&rdquo;, &ldquo;10 N&rdquo;) into an exact net quantity in standard units and shows the <strong>unit price</strong> per kg / L / m / piece (or per 100 g / 100 ml). It lists what each item still lacks for a compliant catalog, and flags a price above the MRP.</p>
+        <p>When you are done, share the <strong>price list as text</strong> (grouped by category, ready for a chat) or the <strong>catalog as CSV</strong> (one row per item with barcode, name, brand, net quantity and unit, price, MRP / SRP, unit price, maker, country of origin, and what is missing) for a spreadsheet, storefront or marketplace upload.</p>
+
+        <h2>Who it&rsquo;s for</h2>
+        <p>Owners of kirana shops in India and sari-sari stores and small groceries in the Philippines who want a digital catalog for ordering, ONDC or a storefront, but have hundreds of SKUs and no time to type them. No sign-up, no server.</p>
+
+        <h2>The label fields it checks</h2>
+        <table class="breakdown">
+          <thead><tr><th>Market</th><th>Rule</th><th>What ScanCat captures and checks</th></tr></thead>
+          <tbody>
+            <tr><td>India</td><td>Legal Metrology Act, 2009 and the Legal Metrology (Packaged Commodities) Rules, 2011</td><td>The declarations a pre-packed commodity carries and a product listing is expected to show: common or generic name, net quantity in standard units, MRP (retail sale price inclusive of all taxes), name and address of manufacturer / packer / importer, country of origin. A selling price above the MRP is flagged: a retailer may not charge more than MRP.</td></tr>
+            <tr><td>Philippines</td><td>Consumer Act of the Philippines (Republic Act No. 7394), price tag requirements</td><td>The price-tag fields: product, net content and price in pesos with centavos.</td></tr>
+            <tr><td>Philippines</td><td>DTI suggested retail prices (SRP) for basic necessities and prime commodities</td><td>An optional SRP per item, typed from the current DTI bulletin; a price above it is flagged. ScanCat ships no SRP values &mdash; they change, so check the current bulletin.</td></tr>
+            <tr><td>Both</td><td>GS1 General Specifications (GTIN, mod-10 check digit, UPC-E)</td><td>Check-digit validation; UPC-E expanded to UPC-A; in-store (restricted circulation) codes, books and coupons recognised by prefix. The GS1 prefix tells you which GS1 office issued the number (890 = GS1 India, 480 = GS1 Philippines), not where the product was made.</td></tr>
+          </tbody>
+        </table>
+        <p>Which quantity a unit price should be quoted per on a price display is a setting (per kg / L, or per 100 g / 100 ml) &mdash; <strong>check current rules</strong> for your market.</p>
+
+        <h2>How it works</h2>
+        <ol class="steps">
+          <li>Optional: paste your distributor&rsquo;s product list into <em>Barcode dictionary</em>. The first row names the columns; a barcode and a name column are required, the rest (brand, pack, category, MRP, SRP, manufacturer, country of origin) are used if present.</li>
+          <li>Tap <em>Scan barcodes</em> and point the phone at the first product.</li>
+          <li>The form opens filled in from the dictionary, or blank for a new barcode. In India, the price starts at the MRP; change it if you sell for less.</li>
+          <li>Press <em>Save to price list</em>. The scanner is ready for the next product. Nothing reaches the list until you press Save.</li>
+          <li>On the home screen, <em>Needs attention</em> shows every item still missing a price or a label field.</li>
+          <li>Export: share the price list as text, or the catalog as CSV.</li>
+        </ol>
+
+        <h2>A worked example</h2>
+        <p>Sri Lakshmi Stores (India) pastes in two rows from its distributor&rsquo;s list, then scans three products. <em>Product names, brands and barcodes here are illustrative.</em></p>
+<pre><code>barcode,name,brand,pack,category,mrp,manufacturer,country_of_origin
+8901000000033,Sona Masoori rice,Annapurna,5 kg,Rice &amp; grains,325,"Annapurna Mills, Mandya",India
+8901000000026,Sunflower oil,Suryakanti,1 L,Oil &amp; ghee,190,"Suryakanti Oils, Guntur",India
+
+Import: 2 added · 0 updated · 0 skipped</code></pre>
+<pre><code>Scan 8901000000033   Found in the dictionary
+                     price starts at MRP 325 → set 310
+                     Unit price ₹62/kg                      Saved
+
+Scan 8901000000040   New barcode — typed: Glucose biscuits, 75g, ₹10, MRP ₹10
+                     Reads as 75 g · Unit price ₹133.33/kg
+                     Still to fill: manufacturer / packer / importer,
+                                    country of origin       Saved
+
+Scan 8901000000026   Found in the dictionary — typed 195
+                     Price ₹195 is above the MRP ₹190 —
+                     a retailer may not charge more than MRP
+                     → changed to 185                       Saved</code></pre>
+        <p>The price list it shares:</p>
+<pre><code>Sri Lakshmi Stores — price list
+As of 08-12-2026
+
+BISCUITS
+Glucose biscuits 75 g — ₹10 (₹133.33/kg)
+
+OIL &amp; GHEE
+Suryakanti Sunflower oil 1 L — ₹185 (MRP ₹190)
+
+RICE &amp; GRAINS
+Annapurna Sona Masoori rice 5 kg — ₹310 (MRP ₹325, ₹62/kg)</code></pre>
+        <p>The biscuits row in the CSV ends <code>…,10.00,10.00,,133.33,kg,,,no,Manufacturer / packer / importer name and address missing; Country of origin missing</code> &mdash; the gap travels with the data. This example is checked by the app&rsquo;s test suite.</p>
+
+        <h2>Build &amp; run</h2>
+        <p>Flutter 3.44 or newer. Connect a phone, or start an emulator, and run:</p>
+<pre><code>git clone https://github.com/sreenivas-sadhu-prabhakara/scancat-barcode-price-list.git
+cd scancat-barcode-price-list
+
+flutter pub get
+flutter run                 # on a connected phone or emulator
+
+flutter test                # barcodes, packs, unit price, gaps, import, export
+flutter analyze
+
+flutter build apk --release # Android
+flutter build ios --release # iOS, on a Mac with Xcode</code></pre>
+        <p>The app asks for the camera the first time the scan screen opens. Refuse it, or use a phone with no camera, and the text field still takes typed or USB-scanned barcodes.</p>
+
+        <h2>What it stores</h2>
+        <p>Two documents on the phone: your catalog with settings, and the barcode dictionary. No account, no server, no sync, no analytics, and the app&rsquo;s own code makes no network calls &mdash; there is no online barcode lookup. Camera decoding is done on the phone by the platform barcode library (Google ML Kit on Android, Apple&rsquo;s Vision on iOS) through the <code>mobile_scanner</code> plugin; see the README for what that library brings with it.</p>
+      </div>
+
+      <h2>Features</h2>
+      <div class="featgrid">
+        <div class="feat">
+          <h3>Scan, price, save, next</h3>
+          <p>The scanner stays open between products. Camera, USB / Bluetooth scanner and typed digits all take the same path.</p>
+        </div>
+        <div class="feat">
+          <h3>Check digit first</h3>
+          <p>EAN-13, EAN-8, UPC-A and UPC-E validated before anything is filled in. UPC and EAN forms of one product are one item.</p>
+        </div>
+        <div class="feat">
+          <h3>Barcode dictionary</h3>
+          <p>Learns every product you save; bulk-fills from a pasted CSV. An import never overwrites a name you gave.</p>
+        </div>
+        <div class="feat">
+          <h3>Exact net quantity</h3>
+          <p>&ldquo;6 x 200 ml&rdquo; reads as 1.2 L; units are normalised to g, kg, ml, L, m, N. No guessing on an unclear pack.</p>
+        </div>
+        <div class="feat">
+          <h3>Unit price</h3>
+          <p>Per kg / L / m / piece or per 100 g / 100 ml, from integer paise or centavos, rounded half up.</p>
+        </div>
+        <div class="feat">
+          <h3>Compliance gaps</h3>
+          <p>MRP, net quantity, maker and origin (India); net content, price and SRP (Philippines). Price above MRP flagged.</p>
+        </div>
+        <div class="feat">
+          <h3>Two exports</h3>
+          <p>A chat-ready price list grouped by category, and a catalog CSV for spreadsheets and marketplace uploads.</p>
+        </div>
+        <div class="feat">
+          <h3>Private by design</h3>
+          <p>Everything on the phone. No sign-up and no online lookup; the export is the backup.</p>
+        </div>
+      </div>
+
+      <div class="note">
+        <p><strong>What this app does not do.</strong> It ships <strong>no product database</strong> and does no online lookup: until you import a list or name a product once, a new barcode opens a blank form. It does not read the label text, so it cannot check that the MRP or net quantity you typed matches the pack. It does not produce ONDC&rsquo;s catalog API format directly &mdash; the CSV carries the fields, and your seller app or storefront maps them.</p>
+        <p>It flags gaps; it is not legal advice. Which declarations apply depends on the commodity and on rules that change &mdash; check current rules. There is no stock, billing, GST/VAT, variable-weight label decoding, multi-phone sync or automatic backup.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>Open MSME · open-source tool for MSMEs in India &amp; the Philippines · MIT</span>
+    <span><a href="https://sreenivas-sadhu-prabhakara.github.io/openmsme/">All tools</a></span>
+  </div>
+</footer>
+
+<script src="assets/ui.js"></script>
+</body>
+</html>

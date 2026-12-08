@@ -1,0 +1,26 @@
+name: scancat
+description: "Scan barcodes into a clean price list for kirana shops and sari-sari stores. Offline, on-device, no account."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Each of these does something the app cannot do itself; see the README.
+  mobile_scanner: ^7.5.0     # camera barcode reading, decoded on the phone
+  shared_preferences: ^2.5.6 # keep the catalog and dictionary on the phone
+  share_plus: ^13.3.1        # hand the price list / CSV to the user's own apps
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
